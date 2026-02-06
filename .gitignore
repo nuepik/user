@@ -14,3 +14,7 @@ node_modules/
 .bash_logout
 *.log
 .env
+.codeoss-cloudworkstations/
+.bun/
+.global_modules/
+.androidsdkroot/
