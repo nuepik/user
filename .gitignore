@@ -1,0 +1,16 @@
+node_modules/
+.npm/
+.cache/
+.config/
+.local/
+.idx/
+.gemini/
+.emu/
+.monospace-ai-index/
+.gitconfig
+.bash_history
+.bashrc
+.profile
+.bash_logout
+*.log
+.env
